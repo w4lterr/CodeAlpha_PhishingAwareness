@@ -27,7 +27,7 @@ Phishing is one of the most common and dangerous cybersecurity threats today, re
 
 | File | Description |
 |------|-------------|
-| `PhishingAwareness.pptx` | Main training presentation |
+| `Phishing Awareness.pptx` | Main training presentation |
 
 ---
 
